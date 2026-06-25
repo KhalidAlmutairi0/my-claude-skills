@@ -7,13 +7,13 @@ A collection of Claude Code skills tuned for my workflows: RFP deck review, pre-
 Install a single skill:
 
 ```bash
-npx skills add https://github.com/<YOUR_GITHUB_USERNAME>/my-claude-skills --skill rfp-deck-review
+npx skills add https://github.com/KhalidAlmutairi0/my-claude-skills --skill rfp-deck-review
 ```
 
 Or clone all skills manually:
 
 ```bash
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/my-claude-skills.git
+git clone https://github.com/KhalidAlmutairi0/my-claude-skills.git
 cp -r my-claude-skills/skills/* ~/.claude/skills/
 ```
 
